@@ -1,0 +1,7 @@
+{
+  "name": "frostline-curling",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Frostline Curling - a complete top-down curling game for make.fun's best curling game bounty."
+}
